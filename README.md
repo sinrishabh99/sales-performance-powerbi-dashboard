@@ -55,3 +55,13 @@ This project presents an interactive Sales Performance Dashboard developed using
 ## Project Purpose
 
 This project demonstrates practical knowledge of Power BI and data analytics through the development of an interactive dashboard that transforms sales data into meaningful business insights.
+
+## Dashboard Preview
+
+### Dashboard Overview
+
+![Dashboard Overview](dashboard-overview.png)
+
+### Dashboard with Applied Filters
+
+![Filtered Dashboard](dashboard-filtered-view.png)
